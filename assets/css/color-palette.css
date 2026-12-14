@@ -1,0 +1,26 @@
+:root {
+  --color-1: #e7efff;
+  --color-2: #d2e3ff;
+  --color-3: #b2c6f9;
+  --color-4: #8fa2d8;
+  --color-5: #707fb0;
+  --color-6: #5d678a;
+  --color-7: #5a5e6d;
+  --frosted-color-1: rgba(231,239,255,0.5);
+  --frosted-color-2: rgba(210,227,255,0.5);
+  --frosted-color-3: rgba(178,198,249,0.5);
+  --frosted-color-4: rgba(143,162,216,0.5);
+  --frosted-color-5: rgba(112,127,176,0.5);
+  --frosted-color-6: rgba(93,103,138,0.5);
+  --frosted-color-7: rgba(90,94,109,0.5);
+}
+:root{
+    --black:var(--color-7);
+    --primary:var(--color-3);
+    --secondary:var(--color-5);
+    --white:var(--color-1);
+    --frosted-black:var(--frosted-color-7);
+    --frosted-primary:var(--frosted-color-3);
+    --frosted-secondary:var(--frosted-color-5);
+    --frosted-white:var(--frosted-color-1);
+}
